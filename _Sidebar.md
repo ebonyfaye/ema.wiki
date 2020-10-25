@@ -1,3 +1,6 @@
+
+***
+
 <details>
 <summary>News</summary>
 
@@ -8,8 +11,8 @@
 <summary>Options</summary>
 
   * [Options](2.-Options)
-  * [Communications](2.1-Communications)
-  * [Message Display](2.2-Message-Display)
+   * [Communications](2.1-Communications)
+   * [Message Display](2.2-Message-Display)
 </details>
 
 <details>
@@ -62,6 +65,8 @@
   * [Purchase](8.1-Purchase)
   * [Repair](8.2-Repair)
 </details>
+
+***
 
 <details>
 <summary>Keybindings</summary>
