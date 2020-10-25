@@ -10,9 +10,9 @@
 <details>
 <summary>Options</summary>
 
-  ## [Options](wiki/2.-Options)
-  1. [Communications](wiki/2.1-Communications)
-  2. [Message Display](wiki/2.2-Message-Display)
+  # [Options](wiki/2.-Options)
+  * [Communications](wiki/2.1-Communications)
+  * [Message Display](wiki/2.2-Message-Display)
 </details>
 <details>
   <summary>Team</summary>
