@@ -6,6 +6,9 @@
   2. list
      * With some
      * Sub bullets
+
+</details>
+<details>
   <summary>Team</summary>
   
   ## Heading
@@ -13,6 +16,9 @@
   2. list
      * With some
      * Sub bullets
+
+</details>
+<details>
   <summary>Toon</summary>
   
   ## Heading
@@ -20,6 +26,9 @@
   2. list
      * With some
      * Sub bullets
+
+</details>
+<details>
   <summary>Display</summary>
   
   ## Heading
