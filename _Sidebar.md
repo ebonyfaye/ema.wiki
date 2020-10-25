@@ -10,7 +10,7 @@
 <details>
 <summary>Options</summary>
 
-  # [Options](wiki/2.-Options)
+  * [Options](wiki/2.-Options)
   * [Communications](wiki/2.1-Communications)
   * [Message Display](wiki/2.2-Message-Display)
 </details>
