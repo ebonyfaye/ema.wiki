@@ -1,0 +1,4 @@
+* Trade
+* Bank
+* Guild
+* Mail
