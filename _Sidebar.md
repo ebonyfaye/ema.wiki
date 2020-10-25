@@ -1,7 +1,7 @@
 <details>
   <summary>Options</summary>
   
-  ## Heading
+  ## [New](wiki/1.-News)
   1. A numbered
   2. list
      * With some
