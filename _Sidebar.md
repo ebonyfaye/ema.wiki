@@ -63,8 +63,6 @@
   * [Repair](8.2-Repair)
 </details>
 
-***
-
 <details>
 <summary>Keybindings</summary>
 
