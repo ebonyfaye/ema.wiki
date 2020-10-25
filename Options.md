@@ -1,3 +1,2 @@
-# Options
 * Communications
 * Message Display
