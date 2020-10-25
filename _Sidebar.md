@@ -3,6 +3,7 @@
 
   #### [News](1.-News)
 </details>
+
 <details>
 <summary>Options</summary>
 
@@ -10,6 +11,7 @@
   * [Communications](2.1-Communications)
   * [Message Display](2.2-Message-Display)
 </details>
+
 <details>
 <summary>Team</summary>
 
@@ -17,6 +19,7 @@
   * [Group List](3.1-Group-List)
   * [ISBoxer](3.2-ISBoxer)
 </details>
+
 <details>
 <summary>Toon</summary>
 
@@ -25,6 +28,7 @@
   * [Talk](4.2-Talk)
   * [Warnings](4.3-Warnings)
 </details>
+
 <details>
 <summary>Display</summary>
 
@@ -32,6 +36,7 @@
   * [Item Use](5.1-Item-Use)
   * [Information](5.2-Information)
 </details>
+
 <details>
 <summary>Quest</summary>
 
@@ -39,6 +44,7 @@
   * [Completion](6.1-Completion)
   * [Tracker](6.2-Tracker)
 </details>
+
 <details>
 <summary>Interaction</summary>
 
@@ -48,6 +54,7 @@
   * [Guild](7.3-Guild)
   * [Mail](7.4-Mail)
 </details>
+
 <details>
 <summary>Vendor</summary>
 
@@ -55,10 +62,13 @@
   * [Purchase](8.1-Purchase)
   * [Repair](8.2-Repair)
 </details>
+
 <details>
 <summary>Keybindings</summary>
 
   #### [Ingame Keybindings](Ingame-Keybindings)
+</details>
+
 <details>
 <summary>/Commands</summary>
 
