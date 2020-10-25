@@ -1,5 +1,5 @@
 <details>
-  <summary>Options</summary>
+  <summary>[New](wiki/1.-News)</summary>
   
   ## [New](wiki/1.-News)
   1. A numbered
