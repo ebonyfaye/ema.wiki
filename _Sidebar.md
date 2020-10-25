@@ -1,5 +1,6 @@
 <details>
 <summary>News</summary>
+
   ## [News](wiki/1.-News)
   1. A numbered
   2. list
@@ -8,6 +9,7 @@
 </details>
 <details>
 <summary>Options</summary>
+
   ## [Options](wiki/2.-Options)
   1. [Communications](wiki/2.1-Communications)
   2. [Message Display](wiki/2.2-Message-Display)
