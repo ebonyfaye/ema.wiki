@@ -1,6 +1,3 @@
-
-***
-
 <details>
 <summary>News</summary>
 
