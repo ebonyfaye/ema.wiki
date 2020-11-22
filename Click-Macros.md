@@ -38,10 +38,15 @@ EMAFocusNight = Sets your Focus to the place of how the team List is order in EM
 EMAFocusTen = Sets your Focus to the place of how the team List is order in EMA GUI. 
 
 -- Follow
+
 EMAFollowMe = Follows Me
+
 EMAFollowStrobeMe = Starts Follow Strobe on me
+
 EMAFollowStrobeOff = Stops Follow Strobe on everyone
+
 EMAFollowTrain = Team will follow in a line/train
+
 EMAFollowStop = Stops follow on everyone!
 
 
