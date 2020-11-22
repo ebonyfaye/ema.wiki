@@ -1,20 +1,20 @@
 This is a Full List of all /click Macros that can be used in custom macros
 
 
-EMAInvite - Invites Party
+EMAInvite = Invites Party
 
-EMADisband - Everyone Leaves the current party/raid there in.
+EMADisband = Everyone Leaves the current party/raid there in.
 
-EMAMaster - Sets The current Window to the master.
+EMAMaster = Sets The current Window to the master.
 
-EMAClickToMove - Toggles Click to move
+EMAClickToMove = Toggles Click to move
 
 
-EMAFocusMaster - Sets Focus to your current Master. -- Note this will not update in combat. 
+EMAFocusMaster = Sets Focus to your current Master. ( Note this will not update in combat. ) 
 
-EMATargetMaster - Targets the Current Master -- Note this will not update in combat. 
+EMATargetMaster = Targets the Current Master  ( Note this will not update in combat. )
 
-EMAAssistMaster - Assist the Current Master -- Note this will not update in combat. 
+EMAAssistMaster = Assist the Current Master  ( Note this will not update in combat. )
 
 
 EMAFocusOne = Sets your Focus to the place of how the team List is order in EMA GUI. 
