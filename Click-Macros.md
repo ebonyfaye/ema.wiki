@@ -18,14 +18,23 @@ EMAAssistMaster - Assist the Current Master -- Note this will not update in comb
 
 
 EMAFocusOne = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusTwo = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusThree = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusFOur = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusFive = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusSix = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusSeven = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusEight = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusNight = Sets your Focus to the place of how the team List is order in EMA GUI. 
+
 EMAFocusTen = Sets your Focus to the place of how the team List is order in EMA GUI. 
 
 -- Follow
