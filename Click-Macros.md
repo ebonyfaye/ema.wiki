@@ -49,5 +49,8 @@ EMAFollowTrain = Team will follow in a line/train
 
 EMAFollowStop = Stops follow on everyone!
 
+--Toon
+EMASETVIEW = Sets the view on everyone/wo master is ticked.
+
 
 
