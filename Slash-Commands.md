@@ -1,5 +1,3 @@
-Slash Commands  
-  
 /ema config    
 /ema push    
 /ema resetsettingsframe    
