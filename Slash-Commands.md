@@ -1,8 +1,8 @@
 Slash Commands
 
-/ema config
-/ema push
-/ema resetsettingsframe
+/ema config  
+/ema push  
+/ema resetsettingsframe  
 
 /ema-comm config
 /ema-comm push
